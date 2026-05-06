@@ -1,0 +1,12 @@
+# Ignore log files and runtime outputs
+logs/
+*.log
+
+# PowerShell temp files
+*.ps1xml
+*.psd1
+*.psc1
+
+# Windows system files
+Thumbs.db
+Desktop.ini
